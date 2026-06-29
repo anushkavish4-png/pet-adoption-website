@@ -9,5 +9,3 @@ HTML5
 CSS3
 ## How to Run
 Open index.html in any browser.
-## Live Demo
-(GitHub Pages link yahan dalna)
