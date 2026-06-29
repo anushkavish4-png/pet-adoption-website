@@ -1,0 +1,44 @@
+ body{
+    background-color: #FFF8E7;
+ }
+.card {
+    width: 300px;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 10px;
+    margin: 5px;
+    display:flex;
+    display:inline-block;
+    flex-wrap: wrap;
+    box-shadow: 5px 5px 5px 5px;
+}
+
+i{
+    color:brown;
+}
+
+img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+
+h2 {
+    color:cadetblue;
+}
+
+span {
+    color: chocolate;
+}
+
+#pets {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+h4{
+    color:brown;
+    text-align: right;
+}
